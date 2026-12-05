@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Inn | Contact</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- nav bar -->
+<header>
+  <nav>
+    <a class="logo" href="home.html">Auto <span>Inn</span></a>
+    <ul class="menu">
+      <li><a href="home.html">Home</a></li>
+      <li class="dropdown">
+        <a href="services.html">Services</a>
+        <ul class="submenu">
+          <li><a href="services.html#tinting">Window Tinting</a></li>
+          <li><a href="services.html#detailing">Vehicle Detailing</a></li>
+          <li><a href="services.html#wrapping">Vehicle Wrapping</a></li>
+          <li><a href="services.html#upgrades">Cosmetic Upgrades</a></li>
+        </ul>
+      </li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- banner -->
+<section class="banner">
+  <h1>Contact Us</h1>
+  <p>Questions? Call, email, or stop by. We would love to hear about your project.</p>
+</section>
+
+<!--contact info -->
+<section class="section">
+  <div class="wrapper">
+    <h2 class="title">Get in Touch</h2>
+    <div class="grid">
+      <div class="box center">
+        <div class="icon">&#9742;</div>
+        <h3>Phone</h3>
+        <p>(848) 932-7500</p>
+      </div>
+      <div class="box center">
+        <div class="icon">&#9993;</div>
+        <h3>Email</h3>
+        <p>info@autoinn.com</p>
+      </div>
+      <div class="box center">
+        <div class="icon">&#128339;</div>
+        <h3>Business Hours</h3>
+        <p>Mon - Fri: 8:00 AM - 6:00 PM<br>Saturday: 9:00 AM - 4:00 PM<br>Sunday: By appointment</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!--locations -->
+<section class="section gray">
+  <div class="wrapper">
+    <h2 class="title">Our Locations</h2>
+    <div class="grid">
+      <div class="box">
+        <h3>New Brunswick Shop</h3>
+        <p>4 Huntington St<br>New Brunswick, NJ 08901</p>
+        <p>Phone: (848) 932-7500</p>
+        <p>Services: Tinting, detailing, wraps, upgrades</p>
+      </div>
+      <div class="box">
+        <h3>Newark Shop</h3>
+        <p>361 Bergen St<br>Newark, NJ 07102</p>
+        <p>Phone: (973) 731-9935</p>
+        <p>Services: Tinting, detailing, upgrades</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ratings and reviews -->
+<section class="section">
+  <div class="wrapper">
+    <h2 class="title">Customer Rating</h2>
+    <div class="center" style="margin-bottom: 30px;">
+      <p class="rating-number">4.9</p>
+      <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+      <p>Average rating from 128 customer reviews</p>
+    </div>
+    <div class="grid">
+      <div class="box">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>"Ceramic tint on my car made a huge difference in the summer heat. Clean work and done in one afternoon."</p>
+        <p><strong>- Michael R.</strong></p>
+      </div>
+      <div class="box">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>"My car looked brand new after the full detail. I could not believe it was the same interior."</p>
+        <p><strong>- Priya S.</strong></p>
+      </div>
+      <div class="box">
+        <p class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+        <p>"Got a satin black wrap and it looks amazing. They explained everything and the price was exactly as quoted."</p>
+        <p><strong>- Daniel K.</strong></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- appointment form -->
+<section class="section gray" id="appointment">
+  <div class="wrapper">
+    <h2 class="title">Request an Appointment</h2>
+    <form action="mailto:info@automotiveservices.com" method="post" enctype="text/plain">
+      <label for="name">Full Name</label>
+      <input type="text" id="name" name="name" required>
+
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+
+      <label for="phone">Phone</label>
+      <input type="tel" id="phone" name="phone">
+
+      <label for="vehicle">Vehicle (year, make, model)</label>
+      <input type="text" id="vehicle" name="vehicle" placeholder="Example: 2009 Nissan 350z">
+
+      <label for="service">Service</label>
+      <select id="service" name="service">
+        <option>Window Tinting</option>
+        <option>Vehicle Detailing</option>
+        <option>Vehicle Wrapping</option>
+        <option>Cosmetic Upgrades</option>
+        <option>Not sure yet</option>
+      </select>
+
+      <label for="message">Tell us about your project</label>
+      <textarea id="message" name="message" rows="5"></textarea>
+
+      <p><button class="button" type="submit">Send Request</button></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrapper grid">
+    <div>
+      <h3>Auto Inn</h3>
+      <p>Window tinting, detailing, wraps, and cosmetic upgrades for your vehicle.</p>
+    </div>
+    <div>
+      <h3>Contact Us</h3>
+      <p>4 Huntington St, New Brunswick, NJ 08901</p>
+      <p>Phone: (848) 932-7500</p>
+      <p>Email: info@autoinn.com</p>
+    </div>
+    <div>
+      <h3>Hours</h3>
+      <p>Mon - Fri: 8:00 AM - 6:00 PM</p>
+      <p>Saturday: 9:00 AM - 4:00 PM</p>
+      <p>Sunday: By appointment</p>
+    </div>
+  </div>
+  <p class="copyright">&copy; 2026 Auto Inn</p>
+</footer>
+
+</body>
+</html>
